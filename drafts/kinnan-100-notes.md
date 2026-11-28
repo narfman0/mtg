@@ -1,6 +1,6 @@
 # Kinnan, Bonder Prodigy: $100 max-power build
 
-List: `drafts/kinnan-100.txt` (100 cards, 30 lands, 16 mana creatures, 9 rocks). Separate from the Bracket 3 draft in `drafts/kinnan.txt`. Not on Moxfield.
+List: `drafts/kinnan-100.txt` (100 cards, 30 lands, 16 mana creatures, 9 rocks). Separate from the Bracket 3 draft in `drafts/kinnan.txt`. On fullpod-dev as "Kinnan, perpetual motion on a student budget" (`1fc43a084768`). Not on Moxfield.
 
 ## Constraints
 - $100 for the whole 100, commander included, at Mana Pool's cheapest in-stock non-foil LP+ copy on 2026-11-28: $96.54 (Scryfall/TCGplayer market for the same list: $160.77). Shipping not counted.

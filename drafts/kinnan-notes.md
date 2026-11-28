@@ -1,6 +1,6 @@
 # Kinnan, Bonder Prodigy: build notes
 
-List: `drafts/kinnan.txt` (v1, 100 cards, 33 lands, 13 mana creatures + 7 rocks). Not on Moxfield yet. Card text read from Scryfall data of 2026-11-21 via card.py. Basis: EDHREC (22,906 decks) plus 188 Bracket 3 lists at $150-700 since 2025-06 (median 33-34 lands).
+List: `drafts/kinnan.txt` (v1, 100 cards, 33 lands, 13 mana creatures + 7 rocks). On fullpod-dev as "Kinnan, perpetual motion enthusiast" (`3013df046197`). Not on Moxfield yet. Card text read from Scryfall data of 2026-11-21 via card.py. Basis: EDHREC (22,906 decks) plus 188 Bracket 3 lists at $150-700 since 2025-06 (median 33-34 lands).
 
 ## Constraints
 - Bracket 3. Game Changers: Seedborn Muse, Rhystic Study, Cyclonic Rift (max 3).
