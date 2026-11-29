@@ -1,6 +1,6 @@
 # Tivit, Seller of Secrets: build notes
 
-List: `drafts/tivit.txt` (v3, 100 cards, 33 lands). Also on fullpod-dev as "Tivit, seller of secrets, buyer of time" (`4e0b73db3543`). Not on Moxfield yet. Card text checked against Scryfall data of 2026-11-20.
+List: `drafts/tivit.txt` (v3, 100 cards, 33 lands). Also on fullpod-dev as "Tivit, seller of secrets, buyer of time" (`4e0b73db3543`, deleted 2026-11-29; superseded by `drafts/tivit-200.txt`). Not on Moxfield yet. Card text checked against Scryfall data of 2026-11-20.
 
 ## Constraints
 - Bracket 3, not cEDH. Game Changers: Smothering Tithe, Rhystic Study (max 3). Plea for Power is the one extra-turn card.

@@ -1,6 +1,6 @@
 # Tivit, Seller of Secrets: $100 max-power build
 
-List: `drafts/tivit-100.txt` (100 cards, 31 lands, 11 rocks + Dark Ritual). Separate from the Bracket 3 draft in `drafts/tivit.txt` and from the Moxfield deck in `decks/tivit.txt`. On fullpod-dev as "Tivit, who moves that the meeting be extended" (`b120cb03bfe1`).
+List: `drafts/tivit-100.txt` (100 cards, 31 lands, 11 rocks + Dark Ritual). Separate from the Bracket 3 draft in `drafts/tivit.txt` and from the Moxfield deck in `decks/tivit.txt`. On fullpod-dev as "Tivit, who moves that the meeting be extended" (`b120cb03bfe1`, deleted 2026-11-29; superseded by `drafts/tivit-200.txt`).
 
 ## Constraints
 - $100 for the whole 100, commander included, at Mana Pool's cheapest in-stock non-foil LP+ copy on 2026-11-28: $96.21 (Scryfall/TCGplayer market for the same list: $153.64). Shipping not counted.
