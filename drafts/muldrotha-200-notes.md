@@ -31,3 +31,18 @@ The cheap original tutors are back: Buried Alive, Crop Rotation (a Game Changer)
   - Fauna Shaman, replacing Golgari Grave-Troll
   - Deathrite Shaman, replacing Rootcoil Creeper
 - Next buys after those: Oko ($5), Teval ($6), Diabolic Intent ($15)
+
+## Applied to fullpod-dev
+On 2026-11-29 the fullpod deck 1e7ce2c83290 was replaced with muldrotha-200-upgraded.txt. Validation: ok, 0 unsupported, bracket 3. The old list is in muldrotha-original.txt.
+
+## Next upgrade tiers
+- Tier 2, muldrotha-250.txt ($250 Mana Pool, bracket 3). Each new card replaces the card after "for":
+  - Oko for Wayfarer's Bauble
+  - Teval for Hedron Crab
+  - Glen Elendra for Mana Leak
+  - Underrealm Lich for Sidisi
+  - Diabolic Intent for Victimize
+- Tier 3, mana base (~$280 for all of it): Zagoth Triome, Watery Grave, Morphic Pool, Undergrowth Stadium, Underground Mortuary, Undercity Sewers, Hedge Maze, Strip Mine, Urborg, Boseiju, Yavimaya, and the 3 fetches. These replace the taplands.
+- Tier 4 (bracket 4):
+  - combo: Phyrexian Altar, Displacer Kitten + Lotus Petal, Hermit Druid + Thassa's Oracle
+  - Game Changers: Rhystic Study, Demonic Tutor, Vampiric Tutor, Fierce Guardianship, Cyclonic Rift, Mana Drain
