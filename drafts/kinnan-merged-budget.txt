@@ -23,7 +23,7 @@
 1 Pemmin's Aura
 1 Walking Ballista
 1 Prismite
-1 Training Grounds
+1 Seedborn Muse
 1 Mana Reflection
 1 Leyline of Abundance
 1 Biomancer's Familiar
@@ -35,8 +35,8 @@
 1 Pull from Tomorrow
 1 Hydroid Krasis
 1 Nezahal, Primal Tide
-1 Spectral Sailor
-1 Fierce Empath
+1 Thrasios, Triton Hero
+1 Finale of Devastation
 1 Eldritch Evolution
 1 Oko, Thief of Crowns
 1 Craterhoof Behemoth
