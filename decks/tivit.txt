@@ -47,6 +47,7 @@
 1 Mind Stone
 1 Mirkwood Bats
 1 Model of Unity
+1 Monologue Tax
 1 Morphic Pool
 1 Mulldrifter
 1 Narset, Parter of Veils
@@ -70,7 +71,6 @@
 1 Shineshadow Snarl
 1 Skyclave Apparition
 1 Skycloud Expanse
-1 Smothering Tithe
 1 Sol Ring
 1 Soulherder
 1 Spire of Industry
@@ -96,3 +96,6 @@
 1 Whirler Rogue
 
 1 Tivit, Seller of Secrets
+
+# Considering
+1 Smothering Tithe
