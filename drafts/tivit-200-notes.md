@@ -21,5 +21,9 @@ List: `drafts/tivit-200.txt` (100 cards, 33 lands, 11 rocks + Dark Ritual). Merg
 - Dovin's Veto, Spell Queller, Wall of Omens, Ravenous Chupacabra, Flickerwisp, Custodi Squire, Merchant of Truth, Solemn Simulacrum, Thought Vessel, Sphinx's Revelation, Propaganda, Windborn Muse, Bite of the Black Rose, Trial of a Time Lord, Disorder in the Court, The Sackville-Bagginses, Terramorphic Expanse: slots for the combo package.
 - Thassa's Oracle: no win without Consultation/Tainted Pact.
 
+## Changes
+- Bond lands (enter untapped with two or more opponents): Sea of Clouds for Arcane Sanctum, Morphic Pool for Path of Ancestry, Vault of Champions for Obscura Storefront. New total $225.62 at Mana Pool ($291.57 TCG). User said leave it there.
+- Upgrades priced but not taken: fetches (Flooded Strand, Polluted Delta, Windswept Heath), City of Brass, Otawara; Grand Abolisher, Silence, Esper Sentinel, Swan Song, Mystic Remora. User doesn't want Rhystic Study or Cyclonic Rift.
+
 ## Ownership
 `tivit` added to OWNED_EXCLUDE (the user is buying the deck; Moxfield list is not built). 36 of the cards are in other built decks; the full-price total above buys everything.
