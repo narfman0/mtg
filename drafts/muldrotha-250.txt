@@ -79,7 +79,7 @@
 1 Deathrite Shaman
 1 Uro, Titan of Nature's Wrath
 1 Llanowar Elves
-1 Sunken Hollow
+1 Watery Grave
 1 Llanowar Wastes
 1 Golgari Rot Farm
 1 Underground River
@@ -87,8 +87,8 @@
 1 Cephalid Coliseum
 1 Fetid Pools
 1 Dreamroot Cascade
-1 Dismal Backwater
+1 Morphic Pool
 1 Thornwood Falls
-1 Jungle Hollow
+1 Undergrowth Stadium
 
 1 Muldrotha, the Gravetide

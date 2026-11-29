@@ -46,3 +46,6 @@ On 2026-11-29 the fullpod deck 1e7ce2c83290 was replaced with muldrotha-200-upgr
 - Tier 4 (bracket 4):
   - combo: Phyrexian Altar, Displacer Kitten + Lotus Petal, Hermit Druid + Thassa's Oracle
   - Game Changers: Rhystic Study, Demonic Tutor, Vampiric Tutor, Fierce Guardianship, Cyclonic Rift, Mana Drain
+
+## Final (2026-11-29): stopped after part of tier 3
+muldrotha-250.txt now also has Watery Grave in place of Sunken Hollow, Morphic Pool in place of Dismal Backwater, and Undergrowth Stadium in place of Jungle Hollow. Each swap keeps the same colour pair. The list costs $271 Mana Pool / $339 Scryfall, and fullpod-dev rates it bracket 3. This is where the user chose to leave the deck.
