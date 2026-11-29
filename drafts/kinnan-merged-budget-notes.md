@@ -1,12 +1,12 @@
 # Kinnan, Bonder Prodigy: merged budget build (no Game Changers, cheap tutors)
 
-List: `drafts/kinnan-merged-budget.txt` (100 cards, 33 lands). Built from `drafts/kinnan-merged.txt` (kept as is, $343, 3 Game Changers, no tutors). Not on Moxfield or fullpod-dev yet. Card text read with card.py (Scryfall data 2026-11-28); prices Mana Pool 2026-11-28.
+List: `drafts/kinnan-merged-budget.txt` (100 cards, 33 lands). The only Kinnan build; the earlier drafts (`kinnan.txt` Bracket 3, `kinnan-100.txt` $100 Bracket 4, `kinnan-merged.txt` $343 no-tutor merge) were deleted and live in git history. On fullpod-dev as "Kinnan, perpetual motion machine" (`267e6ca792d2`); the two older Kinnan decks there were removed. Not on Moxfield. fullpod-dev validation: all 100 cards supported; its bracket estimator says 2 ("5 tutors") because it doesn't detect the Kinnan combos, so treat that as wrong. Card text read with card.py (Scryfall data 2026-11-28); prices Mana Pool 2026-11-28.
 
 ## Cost
 - Whole 100: $172.51 at Mana Pool (Scryfall/TCG $240.19). No proxies needed.
 - 31 nonbasics are already in built decks (Meren, Tatyova, Niv, Satoru, Ureni and others), including Craterhoof, Training Grounds, Return of the Wildspeaker and Spectral Sailor. The other 49, Kinnan included, cost $89.10.
 
-## Swaps from kinnan-merged.txt (saves $178.44)
+## Swaps from the $343 merge (saves $178.44)
 - Rhystic Study -> Guardian Project; Cyclonic Rift -> Into the Roil; Seedborn Muse -> Training Grounds (the three Game Changers).
 - Sylvan Library -> Return of the Wildspeaker; Nyxbloom Ancient -> Mana Reflection; Thrasios -> Spectral Sailor; Ulamog, the Ceaseless Hunger -> Artisan of Kozilek; Swan Song -> Mystical Dispute.
 - Craterhoof kept (main finisher; End-Raze Forerunners is the $0.33 fallback).
