@@ -90,8 +90,15 @@
 1 Shizo, Death's Storehouse
 1 Vampiric Tutor
 
+# Purchased (tagged on Moxfield; [considering] = not in the deck yet)
+1 Archon of Cruelty  [considering]
+1 Cruel Tutor  [considering]
+1 Morphic Pool
+1 Shizo, Death's Storehouse
+
 # Considering
 1 Archon of Cruelty
+1 Cruel Tutor
 1 Deadly Rollick
 1 Fierce Guardianship
 1 Force of Negation
