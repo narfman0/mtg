@@ -1,4 +1,4 @@
-# Muldrotha, the Gravetide: ~$200, no tutors
+# Muldrotha, the Gravetide: ~$200 (tutors allowed)
 
 Source: the fullpod-dev deck "Muldrotha" (id 1e7ce2c83290). It's not on Moxfield. Priced at Mana Pool on 2026-11-28.
 
@@ -20,3 +20,14 @@ Icetill Explorer ($21), Mystic Remora ($8), Teval ($6), Oko ($5), Deathrite ($5)
 
 ## Combos left
 No two-card infinites. Muldrotha + Ghostform + Altar of Dementia needed Lotus Petal for the mana, and Petal is cut.
+
+## Revision: tutors allowed (price is the only constraint)
+The cheap original tutors are back: Buried Alive, Crop Rotation (a Game Changer), Gravebreaker Lamia and Farseek. They replace Grisly Salvage, Springbloom Druid, Nyx Weaver and Rampant Growth.
+- muldrotha-200.txt: $160 Mana Pool / $212 Scryfall, 1 Game Changer
+- muldrotha-200-upgraded.txt: $212 / $275, after the 5 upgrades below
+  - Entomb, replacing Insidious Fungus
+  - Icetill Explorer, replacing Tatyova
+  - Mystic Remora, replacing Seal of Removal
+  - Fauna Shaman, replacing Golgari Grave-Troll
+  - Deathrite Shaman, replacing Rootcoil Creeper
+- Next buys after those: Oko ($5), Teval ($6), Diabolic Intent ($15)

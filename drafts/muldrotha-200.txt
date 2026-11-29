@@ -48,7 +48,7 @@
 1 Assassin's Trophy
 1 Counterspell
 1 Ashiok, Dream Render
-1 Rampant Growth
+1 Farseek
 1 Life from the Loam
 1 Reanimate
 1 Toxic Deluge
@@ -56,9 +56,9 @@
 1 Satyr Wayfinder
 1 Skull Prophet
 1 Insidious Fungus
-1 Grisly Salvage
-1 Springbloom Druid
-1 Nyx Weaver
+1 Buried Alive
+1 Crop Rotation
+1 Gravebreaker Lamia
 1 Evolving Wilds
 1 Terramorphic Expanse
 1 Fabled Passage
