@@ -23,6 +23,8 @@ List: `drafts/tivit-200.txt` (100 cards, 33 lands, 11 rocks + Dark Ritual). Merg
 
 ## Changes
 - Bond lands (enter untapped with two or more opponents): Sea of Clouds for Arcane Sanctum, Morphic Pool for Path of Ancestry, Vault of Champions for Obscura Storefront. New total $225.62 at Mana Pool ($291.57 TCG). User said leave it there.
+- Smothering Tithe to Monologue Tax (user ordered it; Tithe is on the Moxfield maybeboard). $172.66 at Mana Pool; Game Changers now Narset and Notion Thief. fullpod deck replaced in place.
+- Next candidate the user liked: Cyberdrive Awakener ($2.93; noncreature artifacts become 4/4s until end of turn, artifact creatures fly), for Model of Unity. Also priced: Phyrexian Metamorph, Nadier's Nightblade, Archivist of Oghma, Flusterstorm, Expropriate.
 - Upgrades priced but not taken: fetches (Flooded Strand, Polluted Delta, Windswept Heath), City of Brass, Otawara; Grand Abolisher, Silence, Esper Sentinel, Swan Song, Mystic Remora. User doesn't want Rhystic Study or Cyclonic Rift.
 
 ## Ownership
