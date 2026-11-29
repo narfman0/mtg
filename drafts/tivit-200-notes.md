@@ -1,6 +1,6 @@
 # Tivit, Seller of Secrets: merged ~$200 build, no tutors
 
-List: `drafts/tivit-200.txt` (100 cards, 33 lands, 11 rocks + Dark Ritual). Merges the Moxfield deck (`decks/tivit.txt`, = Bracket 3 draft v3) with the $100 max-power draft (`drafts/tivit-100.txt`). Meant to be the one Tivit deck that gets bought. On fullpod-dev as "Tivit, who calls the question (again)" (`4322ff9107f4`); the two older Tivit decks there were deleted 2026-11-29. Server validation: 100 cards, nothing unsupported, Bracket 4 (extra-turn chaining), its "tutors" are only the two basic-land fetchers. Card text checked with card.py, Scryfall data of 2026-11-28.
+List: `drafts/tivit-200.txt` (100 cards, 33 lands, 11 rocks + Dark Ritual). Merges the Moxfield deck (`decks/tivit.txt`, = Bracket 3 draft v3) with the $100 max-power draft (`drafts/tivit-100.txt`). Meant to be the one Tivit deck that gets bought. On Moxfield as `52sppfE0MEi7jZ3xe3XqcA` (synced to `decks/tivit.txt`). On fullpod-dev as "Tivit, who calls the question (again)" (`4322ff9107f4`); the two older Tivit decks there were deleted 2026-11-29. Server validation: 100 cards, nothing unsupported, Bracket 4 (extra-turn chaining), its "tutors" are only the two basic-land fetchers. Card text checked with card.py, Scryfall data of 2026-11-28.
 
 ## Constraints
 - About $200 for the whole 100 at Mana Pool cheapest in-stock (2026-11-29): $201.55 (Scryfall/TCG market: $267.97).

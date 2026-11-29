@@ -1,6 +1,6 @@
 # Muldrotha, the Gravetide: ~$200 (tutors allowed)
 
-Source: the fullpod-dev deck "Muldrotha" (id 1e7ce2c83290). It's not on Moxfield. Priced at Mana Pool on 2026-11-28.
+Source: the fullpod-dev deck "Muldrotha" (id 1e7ce2c83290). Now on Moxfield as `mqI-wDZ4ekq3hoX7tBDB6A` (the `muldrotha-250.txt` list; synced to `decks/muldrotha.txt`, linked from fullpod). Priced at Mana Pool on 2026-11-28.
 
 - Before: $943 Mana Pool, bracket 4 (7 Game Changers), 10 cards fullpod flags as tutors
 - After: $155 Mana Pool / $208 Scryfall, 0 Game Changers, 0 tutors by fullpod's rule (`search your library for` anything other than a basic land), 35 lands, so bracket 3 at most

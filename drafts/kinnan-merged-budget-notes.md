@@ -1,6 +1,6 @@
 # Kinnan, Bonder Prodigy: merged budget build (1 Game Changer, cheap tutors + Finale)
 
-List: `drafts/kinnan-merged-budget.txt` (100 cards, 33 lands). The only Kinnan build; the earlier drafts (`kinnan.txt` Bracket 3, `kinnan-100.txt` $100 Bracket 4, `kinnan-merged.txt` $343 no-tutor merge) were deleted and live in git history. On fullpod-dev as "Kinnan, perpetual motion machine" (`267e6ca792d2`); the two older Kinnan decks there were removed. Not on Moxfield. fullpod-dev validation: all 100 cards supported; its bracket estimator says 3 (Seedborn Muse) but doesn't detect the Kinnan combos, so treat it as low 4. Card text read with card.py (Scryfall data 2026-11-28); prices Mana Pool 2026-11-28.
+List: `drafts/kinnan-merged-budget.txt` (100 cards, 33 lands). The only Kinnan build; the earlier drafts (`kinnan.txt` Bracket 3, `kinnan-100.txt` $100 Bracket 4, `kinnan-merged.txt` $343 no-tutor merge) were deleted and live in git history. On fullpod-dev as "Kinnan, perpetual motion machine" (`267e6ca792d2`); the two older Kinnan decks there were removed. On Moxfield as `FE4rsWg3pki32bWHdkj3PA` (synced to `decks/kinnan.txt`, linked from fullpod). fullpod-dev validation: all 100 cards supported; its bracket estimator says 3 (Seedborn Muse) but doesn't detect the Kinnan combos, so treat it as low 4. Card text read with card.py (Scryfall data 2026-11-28); prices Mana Pool 2026-11-28.
 
 ## Cost
 - Whole 100: $228.11 at Mana Pool (Scryfall/TCG $280.80). Proxy or share Finale of Devastation (owned in Gishath) and it is $201.09.
