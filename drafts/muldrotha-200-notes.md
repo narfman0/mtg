@@ -36,7 +36,7 @@ The cheap original tutors are back: Buried Alive, Crop Rotation (a Game Changer)
 On 2026-11-29 the fullpod deck 1e7ce2c83290 was replaced with muldrotha-200-upgraded.txt. Validation: ok, 0 unsupported, bracket 3. The old list is in muldrotha-original.txt.
 
 ## Next upgrade tiers
-- Tier 2, muldrotha-250.txt ($250 Mana Pool, bracket 3). Each new card replaces the card after "for":
+- Tier 2, muldrotha-250.txt ($250 Mana Pool, bracket 3). Applied to fullpod-dev on 2026-11-29. Each new card replaces the card after "for":
   - Oko for Wayfarer's Bauble
   - Teval for Hedron Crab
   - Glen Elendra for Mana Leak
