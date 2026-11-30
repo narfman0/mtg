@@ -12,10 +12,12 @@
 1 Command Tower
 1 Counterspell
 1 Craterhoof Behemoth
+1 Deadeye Navigator
 1 Devoted Druid
 1 Dreamroot Cascade
 1 Eldritch Evolution
 1 Elvish Mystic
+1 Enduring Vitality
 1 Eternal Witness
 1 Exotic Orchard
 1 Fellwar Stone
@@ -29,6 +31,7 @@
 1 Guardian Project
 1 Heroic Intervention
 1 Hinterland Harbor
+1 Hullbreaker Horror
 1 Hydroid Krasis
 1 Ilysian Caryatid
 1 Incubation Druid
@@ -41,11 +44,9 @@
 1 Lightning Greaves
 1 Llanowar Elves
 1 Mana Reflection
-1 Maraleaf Pixie
 1 Mind Stone
 1 Mystic Remora
 1 Mystic Snake
-1 Mystical Dispute
 1 Nature's Rhythm
 1 Nezahal, Primal Tide
 1 Oko, Thief of Crowns
@@ -53,12 +54,11 @@
 1 Paradise Druid
 1 Path of Ancestry
 1 Pemmin's Aura
+1 Peregrine Drake
 1 Phyrexian Metamorph
 1 Pongify
 1 Priest of Titania
-1 Prismite
 1 Pull from Tomorrow
-1 Rapid Hybridization
 1 Reclamation Sage
 1 Return of the Wildspeaker
 1 Rok-Tahk, Budding Scientist
