@@ -18,3 +18,12 @@ Speed/power: Selvala -> Genesis Hydra; Devoted Druid -> Lorescale Coatl; Springl
 - Avoided as replacements: Tidespout Tyrant (infinite with Sol Ring), Nissa Who Shakes the World, Pili-Pala (infinite with Kinnan + Enduring Vitality), Moonsilver Key and Trophy Mage (tutors).
 - Still in the list and worth watching: Terastodon, Genesis Wave, Koma, Finale at X >= 10, Artisan of Kozilek, Phyrexian Metamorph. None loops.
 - Mana: 33 lands, 10 dorks, 6 rocks (Sol Ring, Arcane Signet, Fellwar, Mind Stone, Simic Signet, Talisman), plus Enduring Vitality and Rok-Tahk. Cut more if the pod finds it too fast.
+
+## Fullpod-dev (2026-12-02)
+- `60d61f62ff04` "Kinnan - Bracket 2 (no combos, no GC)": all 100 cards supported; fullpod estimator says Exhibition/1 (counts Game Changers and tutors only; Chord of Calling is its one tutor). My call: Bracket 2.
+- `267e6ca792d2` renamed "Kinnan - Bracket 4 (combo: Navigator/Drake, Basalt, Freed)", list replaced in place with the live `decks/kinnan.txt` (Moxfield link kept).
+
+## Price (Mana Pool, refreshed 2026-12-02)
+- Whole Bracket 2 list: $183.86 (Scryfall/TCG $222.14).
+- Budget variant `kinnan-bracket2-budget.txt`: $132.73 (Scryfall $180.51), no combos (Spellbook E). Six swaps: Thrasios -> Spectral Sailor, Enduring Vitality -> Farhaven Elf, Beast Whisperer -> Elvish Visionary, Nezahal -> Rampaging Baloths, Chord of Calling -> Llanowar Visionary, Veil of Summer -> Snakeskin Veil. Drops the last Chord tutor (only Finale and Kinnan's ability left).
+- Cards not already in other built decks (31 of 100 are owned elsewhere): 47 cards, $43.01 MP / $64.74 Scryfall for the budget list; `kinnan-bracket2-buylist.txt`. Assumes the owning decks can lend the cards.
