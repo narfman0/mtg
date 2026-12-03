@@ -5,7 +5,7 @@ List: `drafts/kinnan-bracket2.txt` (100 cards, 33 lands). Derived from the live 
 ## Result
 - 0 Game Changers, 0 two-card infinites (Commander Spellbook find-my-combos: 0 combos included; estimate-bracket tag E = Exhibition, its lowest tier). The live list tagged R (Ruthless) with 12 two-card combos.
 - Tutors left: Chord of Calling, Finale of Devastation (plus Kinnan's own ability). Fullpod's estimator counts those two.
-- Mana Pool $177.13 (Scryfall/TCG $222.14), down from $248.83 / $303.33. About $91 of the Scryfall total is cards not already owned in other decks (check_draft `buy`).
+- Mana Pool $166.80 after the later Thrasios -> Spectral Sailor swap (see "Merged" below).
 
 ## Swaps (out -> in)
 Combo pieces: Freed from the Real -> Mulldrifter; Pemmin's Aura -> Harmonize; Basalt Monolith -> Hornet Queen; Mana Reflection -> Beast Whisperer; Peregrine Drake -> Coiling Oracle; Deadeye Navigator -> Avenger of Zendikar; Hullbreaker Horror -> Mystic Confluence.
@@ -23,7 +23,7 @@ Speed/power: Selvala -> Genesis Hydra; Devoted Druid -> Lorescale Coatl; Springl
 - `60d61f62ff04` "Kinnan - Bracket 2 (no combos, no GC)": all 100 cards supported; fullpod estimator says Exhibition/1 (counts Game Changers and tutors only; Chord of Calling is its one tutor). My call: Bracket 2.
 - `267e6ca792d2` renamed "Kinnan - Bracket 4 (combo: Navigator/Drake, Basalt, Freed)", list replaced in place with the live `decks/kinnan.txt` (Moxfield link kept).
 
-## Price (Mana Pool, refreshed 2026-12-02)
-- Whole Bracket 2 list: $183.86 (Scryfall/TCG $222.14).
-- Budget variant `kinnan-bracket2-budget.txt`: $132.73 (Scryfall $180.51), no combos (Spellbook E). Six swaps: Thrasios -> Spectral Sailor, Enduring Vitality -> Farhaven Elf, Beast Whisperer -> Elvish Visionary, Nezahal -> Rampaging Baloths, Chord of Calling -> Llanowar Visionary, Veil of Summer -> Snakeskin Veil. Drops the last Chord tutor (only Finale and Kinnan's ability left).
-- Cards not already in other built decks (31 of 100 are owned elsewhere): 47 cards, $43.01 MP / $64.74 Scryfall for the budget list; `kinnan-bracket2-buylist.txt`. Assumes the owning decks can lend the cards.
+## Merged into one deck (2026-12-02)
+The separate budget variant is gone (files deleted, fullpod deck `af04f6a5f187` removed; both in git history). The Bracket 2 list is the full-price one with one swap from the budget list: Thrasios, Triton Hero -> Spectral Sailor. Enduring Vitality, Beast Whisperer, Nezahal, Chord of Calling and Veil of Summer stay by the owner's choice.
+- Price: Mana Pool $166.80 (Scryfall/TCG $222.42; Thrasios has no non-foil Scryfall price, so that figure is understated).
+- Fullpod-dev `60d61f62ff04` replaced in place (100 cards, all supported, estimator Exhibition/1, one tutor: Chord of Calling). My call: Bracket 2.
