@@ -13,3 +13,7 @@ Force of Will, Narset Parter of Veils, Thassa's Oracle, Smothering Tithe, Rhysti
 
 ## Opt-in, not in the list
 Mana Drain ($50.79), Swan Song ($11.37), Mystic Remora ($7.81), Silent Arbiter ($9.20), Windfall (makes Approach a two-card win).
+
+## Fullpod-dev and bracket (2026-12-02)
+- `648d7075567d` "Kwain - Upgraded pillow fort (no GC)" is the only Kwain deck on the box; the base deck `1ee5395cf183` was deleted at the user's request (draft files stay in the repo).
+- Commander Spellbook: estimate-bracket tag E (Exhibition, lowest tier), find-my-combos 0 included combos. 0 Game Changers, no extra turns, no mass land denial. My call: Bracket 2 by the rules checklist, plays like a strong 2.
