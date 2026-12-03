@@ -17,7 +17,7 @@ List: `drafts/kwain.txt` (100 cards, 33 lands, 9 rocks). Built from 25 sampled E
 - 0 Game Changers, 0 tutors beyond basic-land fetch (Evolving Wilds, Terramorphic, Solemn). My call: Bracket 2 (Exhibition by fullpod's estimator, which counts only Game Changers and tutors). No two-card infinite; Teferi's Ageless Insight + Kwain + Psychosis Crawler is a fast drain but not a loop. Approach of the Second Sun is a slow, visible win.
 
 ## Cost (Mana Pool, 2026-12-02)
-- Whole list $75.56 (Scryfall/TCG $117.54). 24 cards are owned in other decks (Sol Ring, Swords, Path, Counterspell and so on); the other 56 cost $92 at Scryfall prices (`check_draft`). Dearest: Temple Bell, Tempt with Bunnies, Ghostly Prison ($5+).
+- Whole list $75.56 (Scryfall/TCG $117.54), priced as a full buy. Dearest: Temple Bell, Tempt with Bunnies, Ghostly Prison ($5+).
 
 ## Fullpod-dev (2026-12-02)
 - `1ee5395cf183` "Kwain - Bracket 2 pillow fort (group hug)": 100 cards, nothing unresolved, no unsupported cards; estimator says Exhibition (1), no Game Changers, no tutors. Trial game not run. Moxfield link not set.
