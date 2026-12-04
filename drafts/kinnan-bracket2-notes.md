@@ -30,3 +30,6 @@ The separate budget variant is gone (files deleted, fullpod deck `af04f6a5f187` 
 
 ## On Moxfield (2026-12-04)
 `decks/kinnan.txt` (Moxfield `FE4rsWg3pki32bWHdkj3PA`) now equals this draft exactly (100 cards, 0 diff). Spellbook: tag E, 0 combos included. Fullpod `60d61f62ff04` linked to it; the old Bracket 4 deck `267e6ca792d2` is unlinked (the Moxfield list no longer matches it).
+
+## Proxies (2026-12-04)
+Moxfield tags Enduring Vitality and Finale of Devastation as proxies (printed via tcg-mint); Kinnan himself is bought real.

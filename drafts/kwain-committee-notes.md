@@ -15,3 +15,6 @@ List: `drafts/kwain-committee.txt` (100 cards, 33 lands). Four core swaps from `
 
 ## Not taken (optional, feel calls)
 Teferi, Time Raveler -> Restoration Angel; Imprisoned in the Moon -> Prison Term; Secret Rendezvous -> Gideon, Ally of Zendikar; Jace Beleren -> Sunscorch Regent; Decanter of Endless Water -> Shark Typhoon; 33 -> 32 lands. Do not add: Windfall, Mind Over Matter, Displacer Kitten, Venser, any tutor.
+
+## On Moxfield (2026-12-04)
+`decks/kwain.txt` now equals this draft (0 diff). Proxy-tagged: Jace, the Mind Sculptor. Fullpod `648d7075567d` already carries this list.
