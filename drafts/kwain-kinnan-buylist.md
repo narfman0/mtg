@@ -1,0 +1,171 @@
+# Kwain + Kinnan real-buy list (Mana Pool), 3 proxied: Jace TMS, Finale of Devastation, Enduring Vitality
+
+## Kwain (drafts/kwain-committee.txt): $88.35
+
+- 1x Faerie Mastermind — $11.98
+- 1x Hallowed Fountain — $7.11
+- 1x Teferi, Hero of Dominaria — $5.08
+- 1x Ghostly Prison — $5.05
+- 1x Approach of the Second Sun — $4.61
+- 1x Kami of the Crescent Moon — $4.42
+- 1x Norn's Annex — $4.38
+- 1x Teferi's Ageless Insight — $4.15
+- 1x Teferi, Time Raveler — $3.93
+- 1x Baneslayer Angel — $2.89
+- 1x Decanter of Endless Water — $2.34
+- 1x Counterspell — $2.27
+- 1x Dovin's Veto — $2.08
+- 1x Propaganda — $2.06
+- 1x Wizard Class — $1.93
+- 1x Thought Vessel — $1.49
+- 1x Swords to Plowshares — $1.27
+- 1x Ominous Seas — $1.23
+- 1x Jace Beleren — $1.18
+- 1x Prosperity — $1.12
+- 1x Sol Ring — $1.08
+- 1x Generous Gift — $0.98
+- 1x Path to Exile — $0.96
+- 1x Psychosis Crawler — $0.88
+- 1x Loran of the Third Path — $0.81
+- 1x Angel of Serenity — $0.78
+- 1x Fellwar Stone — $0.72
+- 1x Archmage Emeritus — $0.70
+- 1x Cryptic Command — $0.66
+- 1x The Council of Four — $0.54
+- 1x Brainstorm — $0.46
+- 1x Windborn Muse — $0.42
+- 1x Triskaidekaphile — $0.37
+- 1x Council's Judgment — $0.36
+- 1x Arcane Signet — $0.36
+- 1x Dream Trawler — $0.33
+- 1x Mystic Confluence — $0.31
+- 1x Supreme Verdict — $0.26
+- 1x Aetherize — $0.26
+- 1x Chasm Skulker — $0.25
+- 1x Adarkar Wastes — $0.25
+- 1x Austere Command — $0.21
+- 1x Mind Stone — $0.20
+- 1x Sphinx's Revelation — $0.19
+- 1x Mulldrifter — $0.19
+- 1x Wall of Omens — $0.15
+- 1x Unexpectedly Absent — $0.15
+- 1x Terramorphic Expanse — $0.15
+- 1x Temple of Enlightenment — $0.15
+- 1x Talisman of Progress — $0.15
+- 1x Sun Titan — $0.15
+- 1x Spectral Sailor — $0.15
+- 1x Solemn Simulacrum — $0.15
+- 1x Skycloud Expanse — $0.15
+- 1x Settle the Wreckage — $0.15
+- 1x Serra Angel — $0.15
+- 1x Secret Rendezvous — $0.15
+- 1x Reality Shift — $0.15
+- 1x Prairie Stream — $0.15
+- 1x Port Town — $0.15
+- 1x Mnemonic Wall — $0.15
+- 1x Memory Lapse — $0.15
+- 1x Kwain, Itinerant Meddler — $0.15
+- 1x Irrigated Farmland — $0.15
+- 1x Imprisoned in the Moon — $0.15
+- 1x Glacial Fortress — $0.15
+- 1x Fact or Fiction — $0.15
+- 1x Evolving Wilds — $0.15
+- 1x Elspeth, Sun's Champion — $0.15
+- 1x Dictate of Kruphix — $0.15
+- 1x Commander's Sphere — $0.15
+- 1x Command Tower — $0.15
+- 1x Castle Ardenvale — $0.15
+- 1x Body of Knowledge — $0.15
+- 1x Baird, Steward of Argive — $0.15
+- 1x Azorius Signet — $0.15
+- 1x Azorius Guildgate — $0.15
+- 1x Azorius Chancery — $0.15
+- 1x Archon of Absolution — $0.15
+- 1x Absorb — $0.15
+- 9x Plains — $0.00 each ($0.00)
+- 10x Island — $0.00 each ($0.00)
+
+## Kinnan (decks/kinnan.txt): $123.53
+
+- 1x Kinnan, Bonder Prodigy — $12.76
+- 1x Heroic Intervention — $9.36
+- 1x Birds of Paradise — $8.84
+- 1x Mystic Remora — $7.81
+- 1x Nezahal, Primal Tide — $6.53
+- 1x Breeding Pool — $6.51
+- 1x Chord of Calling — $5.62
+- 1x Beast Whisperer — $5.36
+- 1x Guardian Project — $5.21
+- 1x Walking Ballista — $4.80
+- 1x Koma, Cosmos Serpent — $4.03
+- 1x Lightning Greaves — $3.45
+- 1x Kogla, the Titan Ape — $3.43
+- 1x An Offer You Can't Refuse — $3.06
+- 1x Veil of Summer — $2.53
+- 1x Phyrexian Metamorph — $2.44
+- 1x Elemental Bond — $2.29
+- 1x Counterspell — $2.27
+- 1x Return of the Wildspeaker — $2.08
+- 1x Arcane Denial — $1.97
+- 1x Fyndhorn Elves — $1.34
+- 1x Biomancer's Familiar — $1.21
+- 1x Eternal Witness — $1.12
+- 1x Sol Ring — $1.08
+- 1x Botanical Sanctum — $1.04
+- 1x Rok-Tahk, Budding Scientist — $1.01
+- 1x Dreamroot Cascade — $1.00
+- 1x Pongify — $0.97
+- 1x Sylvan Caryatid — $0.93
+- 1x Ghalta, Primal Hunger — $0.78
+- 1x Priest of Titania — $0.73
+- 1x Fellwar Stone — $0.72
+- 1x Waterlogged Grove — $0.71
+- 1x Incubation Druid — $0.69
+- 1x Mistcutter Hydra — $0.61
+- 1x Beast Within — $0.41
+- 1x Mystic Snake — $0.39
+- 1x Artisan of Kozilek — $0.39
+- 1x Avenger of Zendikar — $0.37
+- 1x Kenrith's Transformation — $0.36
+- 1x Arcane Signet — $0.36
+- 1x Hooded Hydra — $0.33
+- 1x End-Raze Forerunners — $0.33
+- 1x Mystic Confluence — $0.31
+- 1x Managorger Hydra — $0.31
+- 1x Garruk's Uprising — $0.30
+- 1x Yavimaya Coast — $0.26
+- 1x Ornithopter of Paradise — $0.26
+- 1x Elvish Mystic — $0.25
+- 1x Genesis Hydra — $0.21
+- 1x Mind Stone — $0.20
+- 1x Flooded Grove — $0.20
+- 1x Simic Signet — $0.19
+- 1x Mulldrifter — $0.19
+- 1x Talisman of Curiosity — $0.16
+- 1x Hinterland Harbor — $0.16
+- 1x Vineglimmer Snarl — $0.15
+- 1x Thornwood Falls — $0.15
+- 1x Terastodon — $0.15
+- 1x Temple of Mystery — $0.15
+- 1x Spectral Sailor — $0.15
+- 1x Reclamation Sage — $0.15
+- 1x Reality Shift — $0.15
+- 1x Pull from Tomorrow — $0.15
+- 1x Primeval Bounty — $0.15
+- 1x Path of Ancestry — $0.15
+- 1x Paradise Druid — $0.15
+- 1x Lorescale Coatl — $0.15
+- 1x Llanowar Elves — $0.15
+- 1x Into the Roil — $0.15
+- 1x Ilysian Caryatid — $0.15
+- 1x Hydroid Krasis — $0.15
+- 1x Hornet Queen — $0.15
+- 1x Harmonize — $0.15
+- 1x Genesis Wave — $0.15
+- 1x Exotic Orchard — $0.15
+- 1x Command Tower — $0.15
+- 1x Coiling Oracle — $0.15
+- 7x Island — $0.00 each ($0.00)
+- 13x Forest — $0.00 each ($0.00)
+
+**Both decks, real buy: $211.88**
