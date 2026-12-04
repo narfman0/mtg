@@ -81,3 +81,7 @@
 1 Yavimaya Coast
 
 1 Kinnan, Bonder Prodigy
+
+# Proxies (tagged on Moxfield; also listed above)
+1 Enduring Vitality
+1 Finale of Devastation
