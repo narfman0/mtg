@@ -27,3 +27,6 @@ Speed/power: Selvala -> Genesis Hydra; Devoted Druid -> Lorescale Coatl; Springl
 The separate budget variant is gone (files deleted, fullpod deck `af04f6a5f187` removed; both in git history). The Bracket 2 list is the full-price one with one swap from the budget list: Thrasios, Triton Hero -> Spectral Sailor. Enduring Vitality, Beast Whisperer, Nezahal, Chord of Calling and Veil of Summer stay by the owner's choice.
 - Price: Mana Pool $166.80 (Scryfall/TCG $222.42; Thrasios has no non-foil Scryfall price, so that figure is understated).
 - Fullpod-dev `60d61f62ff04` replaced in place (100 cards, all supported, estimator Exhibition/1, one tutor: Chord of Calling). My call: Bracket 2.
+
+## On Moxfield (2026-12-04)
+`decks/kinnan.txt` (Moxfield `FE4rsWg3pki32bWHdkj3PA`) now equals this draft exactly (100 cards, 0 diff). Spellbook: tag E, 0 combos included. Fullpod `60d61f62ff04` linked to it; the old Bracket 4 deck `267e6ca792d2` is unlinked (the Moxfield list no longer matches it).

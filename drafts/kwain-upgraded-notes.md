@@ -17,3 +17,6 @@ Mana Drain ($50.79), Swan Song ($11.37), Mystic Remora ($7.81), Silent Arbiter (
 ## Fullpod-dev and bracket (2026-12-02)
 - `648d7075567d` "Kwain - Upgraded pillow fort (no GC)" is the only Kwain deck on the box; the base deck `1ee5395cf183` was deleted at the user's request (its draft files were removed from the repo too).
 - Commander Spellbook: estimate-bracket tag E (Exhibition, lowest tier), find-my-combos 0 included combos. 0 Game Changers, no extra turns, no mass land denial. My call: Bracket 2 by the rules checklist, plays like a strong 2.
+
+## On Moxfield (2026-12-04)
+`decks/kwain.txt` (Moxfield `DLRdRNCBVkCl7AFNUVI49w`, added to `DECKS`) equals this draft exactly (100 cards, 0 diff). Spellbook: tag E, 0 combos included. Fullpod `648d7075567d` linked to it.
