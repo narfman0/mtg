@@ -38,6 +38,7 @@ DECKS = {
     "tivit": "52sppfE0MEi7jZ3xe3XqcA",
     "kinnan": "FE4rsWg3pki32bWHdkj3PA",
     "muldrotha": "mqI-wDZ4ekq3hoX7tBDB6A",
+    "kwain": "DLRdRNCBVkCl7AFNUVI49w",
 }
 
 BASE = os.path.dirname(os.path.abspath(__file__))
