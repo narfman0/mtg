@@ -1,0 +1,84 @@
+1 Absorb
+1 Adarkar Wastes
+1 Aetherize
+1 Angel of Serenity
+1 Approach of the Second Sun
+1 Arcane Denial
+1 Arcane Signet
+1 Archmage Emeritus
+1 Archon of Absolution
+1 Austere Command
+1 Azorius Chancery
+1 Azorius Guildgate
+1 Azorius Signet
+1 Baird, Steward of Argive
+1 Body of Knowledge
+1 Brainstorm
+1 Chasm Skulker
+1 Command Tower
+1 Commander's Sphere
+1 Council's Judgment
+1 Counterspell
+1 Cryptic Command
+1 Decanter of Endless Water
+1 Dictate of Kruphix
+1 Dovin's Veto
+1 Dream Trawler
+1 Elspeth, Sun's Champion
+1 Evolving Wilds
+1 Fact or Fiction
+1 Faerie Mastermind
+1 Fellwar Stone
+1 Generous Gift
+1 Ghostly Prison
+1 Glacial Fortress
+1 Hallowed Fountain
+1 Howling Mine
+1 Imprisoned in the Moon
+1 Irrigated Farmland
+10 Island
+1 Jace Beleren
+1 Jace, the Mind Sculptor
+1 Kami of the Crescent Moon
+1 Loran of the Third Path
+1 Mind Stone
+1 Mnemonic Wall
+1 Mulldrifter
+1 Mystic Confluence
+1 Norn's Annex
+1 Ominous Seas
+1 Path to Exile
+9 Plains
+1 Port Town
+1 Prairie Stream
+1 Propaganda
+1 Prosperity
+1 Psychosis Crawler
+1 Reality Shift
+1 Reliquary Tower
+1 Secret Rendezvous
+1 Serra Angel
+1 Settle the Wreckage
+1 Skycloud Expanse
+1 Sol Ring
+1 Solemn Simulacrum
+1 Spectral Sailor
+1 Sphinx's Revelation
+1 Sun Titan
+1 Supreme Verdict
+1 Swords to Plowshares
+1 Talisman of Progress
+1 Teferi's Ageless Insight
+1 Teferi, Hero of Dominaria
+1 Teferi, Time Raveler
+1 Temple Bell
+1 Temple of Enlightenment
+1 Terramorphic Expanse
+1 The Council of Four
+1 Thought Vessel
+1 Triskaidekaphile
+1 Wall of Omens
+1 Windborn Muse
+1 Wizard Class
+
+1 Kwain, Itinerant Meddler
