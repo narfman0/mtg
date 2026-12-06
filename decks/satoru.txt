@@ -1,8 +1,8 @@
 1 Ancient Silver Dragon
 1 Arcane Signet
+1 Archon of Cruelty
 1 Archpriest of Shadows
 1 Baleful Strix
-1 Blightsteel Colossus
 1 Brainstorm
 1 Changeling Outcast
 1 Choked Estuary
@@ -11,6 +11,7 @@
 1 Consecrated Sphinx
 1 Counterspell
 1 Creeping Tar Pit
+1 Cruel Tutor
 1 Cut Down
 1 Cyclonic Rift
 1 Dark Ritual
@@ -32,7 +33,6 @@
 1 Grazilaxx, Illithid Scholar
 1 Gudul Lurker
 1 Higure, the Still Wind
-1 Imperial Seal
 1 Ingenious Infiltrator
 1 Ink-Eyes, Servant of Oni
 10 Island
@@ -85,20 +85,13 @@
 
 # Proxies (tagged on Moxfield; also listed above)
 1 Demonic Tutor
-1 Imperial Seal
 1 Morphic Pool
-1 Shizo, Death's Storehouse
 1 Vampiric Tutor
 
 # Purchased (tagged on Moxfield; [considering] = not in the deck yet)
-1 Archon of Cruelty  [considering]
-1 Cruel Tutor  [considering]
 1 Morphic Pool
-1 Shizo, Death's Storehouse
 
 # Considering
-1 Archon of Cruelty
-1 Cruel Tutor
 1 Deadly Rollick
 1 Fierce Guardianship
 1 Force of Negation
