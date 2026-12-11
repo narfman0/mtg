@@ -85,11 +85,7 @@
 
 # Proxies (tagged on Moxfield; also listed above)
 1 Demonic Tutor
-1 Morphic Pool
 1 Vampiric Tutor
-
-# Purchased (tagged on Moxfield; [considering] = not in the deck yet)
-1 Morphic Pool
 
 # Considering
 1 Deadly Rollick
@@ -99,8 +95,10 @@
 1 Great Whale
 1 Hullbreaker Horror
 1 Mana Drain
+1 Night's Whisper
 1 Palinchron
 1 Peregrine Drake
 1 Polluted Delta
 1 Swan Song
+1 Thought Vessel
 1 Urborg, Tomb of Yawgmoth

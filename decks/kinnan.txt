@@ -82,6 +82,26 @@
 
 1 Kinnan, Bonder Prodigy
 
+# Sideboard (on Moxfield; swaps in and out, not part of the deck)
+1 Basalt Monolith
+1 Craterhoof Behemoth
+1 Deadeye Navigator
+1 Devoted Druid
+1 Eldritch Evolution
+1 Freed from the Real
+1 Hullbreaker Horror
+1 Leyline of Abundance
+1 Mana Reflection
+1 Nature's Rhythm
+1 Oko, Thief of Crowns
+1 Pemmin's Aura
+1 Peregrine Drake
+1 Seedborn Muse
+1 Selvala, Heart of the Wilds
+1 Shared Summons
+1 Springleaf Drum
+1 Thrasios, Triton Hero
+
 # Proxies (tagged on Moxfield; also listed above)
 1 Enduring Vitality
 1 Finale of Devastation
