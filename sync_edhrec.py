@@ -128,16 +128,17 @@ def deck_sections(path):
     """Split a decks/*.txt snapshot into its sections.
 
     Format: mainboard, blank line, commander(s), then optional '# ...' sections
-    -- '# Proxies' (a subset of the mainboard) and '# Considering' (the
-    maybeboard: candidates, not part of the deck).
+    -- '# Sideboard' (swap-ins kept with the deck), '# Proxies' (a subset of the
+    mainboard) and '# Considering' (the maybeboard: candidates, not part of the deck).
     """
-    out = {"mainboard": [], "commanders": [], "proxies": [], "considering": []}
+    out = {"mainboard": [], "commanders": [], "sideboard": [], "proxies": [], "considering": []}
     key = "mainboard"
     for raw in open(path):
         line = raw.strip()
         if line.startswith("#"):
             low = line.lower()
             key = ("considering" if "considering" in low
+                   else "sideboard" if low.startswith("# sideboard")
                    else "proxies" if "prox" in low else "other")
             out.setdefault(key, [])
             continue
@@ -152,7 +153,7 @@ def deck_sections(path):
 def deck_cards(path):
     """(commanders, every distinct card name worth caching a page for)."""
     s = deck_sections(path)
-    cards = s["mainboard"] + s["commanders"] + s["considering"]
+    cards = s["mainboard"] + s["commanders"] + s["sideboard"] + s["considering"]
     return s["commanders"], list(dict.fromkeys(cards))
 
 

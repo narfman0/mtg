@@ -3,12 +3,14 @@
 
 Usage: sync_decks.py [deck ...]     (no args = sync all)
 
-Writes decks/<name>.txt as: mainboard, blank line, commander(s), then one
-section per Moxfield tag the deck's author put on cards. Two tags keep
+Writes decks/<name>.txt as: mainboard, blank line, commander(s), then a
+"# Sideboard" section (Moxfield's sideboard: cards kept with the deck to swap
+in, not part of the 100), then one section per Moxfield tag the deck's author put on cards. Two tags keep
 their long-standing headings: "# Proxies" (cards carrying "proxy" -- a
 subset of the list above, not extra cards) and "# Purchased" (cards tagged
 "purchased" -- bought but not necessarily arrived, so usually still
-maybeboard entries, marked [considering]). Every other tag gets a
+maybeboard entries, marked [considering]; a tagged sideboard card is marked
+[sideboard]). Every other tag gets a
 "# Tagged <tag>" section in the same shape ("printme", say), so a new tag
 on Moxfield needs no change here. Then a "# Considering" section (the
 maybeboard: candidates, not part of the deck). Deck changes are committed
@@ -66,7 +68,8 @@ def tagged(tag, names=None):
                 continue
             if section and section.startswith(want) and line.strip():
                 count, _, card = line.partition(" ")
-                out.setdefault(card.replace("  [considering]", ""), []).append((name, int(count)))
+                card = card.replace("  [considering]", "").replace("  [sideboard]", "")
+                out.setdefault(card, []).append((name, int(count)))
     return out
 UA = "mtg-deck-helper/1.0 (narfman0@gmail.com; personal deck sync)"
 
@@ -85,6 +88,10 @@ def sync(name, public_id):
     boards = deck["boards"]
     out = board_lines(boards["mainboard"])
     out += [""] + board_lines(boards["commanders"])
+    side = boards.get("sideboard", {"count": 0})
+    if side["count"]:
+        out += ["", "# Sideboard (on Moxfield; swaps in and out, not part of the deck)"] + board_lines(side)
+    in_side = {v["card"]["name"]: v["quantity"] for v in side.get("cards", {}).values()}
     tags = deck.get("authorTags") or {}
     in_deck = {v["card"]["name"]: v["quantity"]
                for b in ("mainboard", "commanders")
@@ -102,12 +109,13 @@ def sync(name, public_id):
             by_tag.setdefault(t.lower(), set()).add(card_name)
     counts = {}
     for tag in sorted(by_tag, key=lambda t: (t not in HEADINGS, list(HEADINGS).index(t) if t in HEADINGS else 0, t)):
-        names = sorted(n for n in by_tag[tag] if n in in_deck or n in in_maybe)
+        names = sorted(n for n in by_tag[tag] if n in in_deck or n in in_side or n in in_maybe)
         if not names:
             continue
         counts[tag] = len(names)
         out += ["", HEADINGS.get(tag, f"# Tagged {tag} (tagged on Moxfield; [considering] = not in the deck yet)")]
-        out += [f"{in_deck.get(n) or in_maybe[n]} {n}" + ("" if n in in_deck else "  [considering]") for n in names]
+        out += [f"{in_deck.get(n) or in_side.get(n) or in_maybe[n]} {n}"
+                + ("" if n in in_deck else "  [sideboard]" if n in in_side else "  [considering]") for n in names]
     if maybe["count"]:
         out += ["", "# Considering"] + board_lines(maybe)
 
@@ -116,7 +124,7 @@ def sync(name, public_id):
         fh.write("\n".join(out) + "\n")
     tagged = ", ".join(f"{k} {t}" for t, k in counts.items()) or "no tags"
     print(f"{name}: {deck['name']!r} -> {path} "
-          f"({boards['mainboard']['count']} main + {boards['commanders']['count']} cmdr"
+          f"({boards['mainboard']['count']} main + {boards['commanders']['count']} cmdr + {side['count']} side"
           f" + {maybe['count']} considering; {tagged})")
 
 
