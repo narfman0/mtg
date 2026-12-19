@@ -49,3 +49,11 @@ On 2026-11-29 the fullpod deck 1e7ce2c83290 was replaced with muldrotha-200-upgr
 
 ## Final (2026-11-29): stopped after part of tier 3
 muldrotha-250.txt now also has Watery Grave in place of Sunken Hollow, Morphic Pool in place of Dismal Backwater, and Undergrowth Stadium in place of Jungle Hollow. Each swap keeps the same colour pair. The list costs $271 Mana Pool / $339 Scryfall, and fullpod-dev rates it bracket 3. This is where the user chose to leave the deck.
+
+## Power-down to low Bracket 3 (2026-12-18)
+Four-reviewer committee (power, budget, pod play, EDHREC data). The user took the 9 core swaps on Moxfield (cut cards kept in its maybeboard), and fullpod-dev deck 1e7ce2c83290 was replaced in place: validation ok, bracket 3, 1 Game Changer.
+- $280 -> $170 Mana Pool, $394 -> $241 Scryfall. Spellbook tag P, 0 combos.
+- Swaps: Entomb -> Grisly Salvage; Diabolic Intent -> Deadly Dispute; Ashnod's Altar -> Viscera Seer; Oko -> Liliana, Death's Majesty; Glen Elendra -> Mystic Snake; Mystic Remora -> River Kelpie; Icetill Explorer -> Conduit of Worlds; Exploration -> Llanowar Scout; Morphic Pool -> Dismal Backwater.
+- To Bracket 2 ($157, Spellbook E): Crop Rotation -> Springbloom Druid, Fauna Shaman -> Merfolk Looter, Reanimate -> Unearth.
+- Optional, feel call: Birds -> Paradise Druid, Underrealm Lich -> Golgari Grave-Troll, Ripples of Undeath -> Nyx Weaver, Spore Frog -> Wall of Blossoms, Pernicious Deed -> Maelstrom Pulse, Dauthi Voidwalker -> Grim Flayer.
+- Never add Kheru Goldkeeper: infinite Treasures with Kaya's Ghostform + Altar of Dementia.
