@@ -17,7 +17,6 @@
 1 Command Tower
 1 Conduit of Worlds
 1 Counterspell
-1 Crop Rotation
 1 Dauthi Voidwalker
 1 Deadly Dispute
 1 Deathrite Shaman
@@ -72,6 +71,7 @@
 1 Skull Prophet
 1 Sol Ring
 1 Spore Frog
+1 Springbloom Druid
 1 Stitcher's Supplier
 3 Swamp
 1 Syr Konrad, the Grim
@@ -95,6 +95,7 @@
 
 # Considering
 1 Ashnod's Altar
+1 Crop Rotation
 1 Diabolic Intent
 1 Entomb
 1 Exploration
