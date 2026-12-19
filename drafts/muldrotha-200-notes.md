@@ -60,3 +60,11 @@ Four-reviewer committee (power, budget, pod play, EDHREC data). The user took th
 
 ## Crop Rotation -> Springbloom Druid (2026-12-19)
 A panel (pro, EDHREC, theorist, critic) looked at the swap; the user made it on Moxfield. The deck now has 0 Game Changers. The alternate pick was Harrow. Elvish Reclaimer, Expedition Map and Sylvan Scrying were rejected because each one still tutors for a nonbasic land. If the deck needs fewer tutors later, Fauna Shaman -> Merfolk Looter is next. fullpod-dev deck 1e7ce2c83290 was replaced in place: validation ok, 100 cards, 0 Game Changers. Its estimator now rates the deck Bracket 2 ("Core"), with 4 tutors: Buried Alive, Farseek, Fauna Shaman, Gravebreaker Lamia.
+
+## High Bracket 2 purchase pass (2026-12-19)
+Two committees (power audit, EDHREC data, online Bracket 2 lists, pod/mana; then staples sweep, 55-list Bracket 2 frequency, role structure, skeptic). The user took 10 swaps on Moxfield before buying:
+- Farseek -> Rampant Growth; Llanowar Scout -> Rootcoil Creeper; Dismal Backwater -> Sunken Hollow
+- Fauna Shaman -> Sidisi, Brood Tyrant; Windfall -> Seal of Removal; Mystic Snake -> Solemn Simulacrum; Ashiok -> Awaken the Honored Dead; Conduit of Worlds -> Aether Spellbomb; Thornwood Falls -> Myriad Landscape; Deadly Dispute -> Wayfarer's Bauble
+- Result: $159 Mana Pool / $226 Scryfall, 35 lands (17 sources each colour), 0 Game Changers, 2 tutors by fullpod's rule (Buried Alive, Gravebreaker Lamia), Spellbook E with 0 combos.
+- Open options: Putrefy -> Grist, the Hunger Tide; Dauthi Voidwalker (0/55 Bracket 2 lists) out; Fetid Pools -> Shipwreck Marsh; Swiftfoot Boots.
+- Rejected for the pod: Twilight Diviner, Braids Arisen Nightmare, Seal of Doom, Nevinyrral's Disk; tutors by fullpod's rule: Foreboding Landscape, Binding the Old Gods, Lotuslight Dancers.
