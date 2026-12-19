@@ -27,7 +27,7 @@ from datetime import datetime, timedelta, timezone
 BASE = os.path.dirname(os.path.abspath(__file__))
 PRICES = os.path.join(BASE, "manapool-prices.json")
 URL = "https://manapool.com/api/v1/prices/singles"
-UA = "mtg-deck-helper/1.0 (narfman0@gmail.com; personal deck research)"
+UA = os.environ.get("MTG_USER_AGENT", "mtg-deck-helper/1.0 (personal deck research)")  # set to add a contact
 
 
 def download():

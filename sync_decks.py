@@ -71,7 +71,8 @@ def tagged(tag, names=None):
                 card = card.replace("  [considering]", "").replace("  [sideboard]", "")
                 out.setdefault(card, []).append((name, int(count)))
     return out
-UA = "mtg-deck-helper/1.0 (narfman0@gmail.com; personal deck sync)"
+# Generic by default; set MTG_USER_AGENT (e.g. with a contact address) to override.
+UA = os.environ.get("MTG_USER_AGENT", "mtg-deck-helper/1.0 (personal deck sync)")
 
 
 def board_lines(board):

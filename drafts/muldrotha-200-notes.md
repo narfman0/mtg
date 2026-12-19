@@ -57,3 +57,6 @@ Four-reviewer committee (power, budget, pod play, EDHREC data). The user took th
 - To Bracket 2 ($157, Spellbook E): Crop Rotation -> Springbloom Druid, Fauna Shaman -> Merfolk Looter, Reanimate -> Unearth.
 - Optional, feel call: Birds -> Paradise Druid, Underrealm Lich -> Golgari Grave-Troll, Ripples of Undeath -> Nyx Weaver, Spore Frog -> Wall of Blossoms, Pernicious Deed -> Maelstrom Pulse, Dauthi Voidwalker -> Grim Flayer.
 - Never add Kheru Goldkeeper: infinite Treasures with Kaya's Ghostform + Altar of Dementia.
+
+## Crop Rotation -> Springbloom Druid (2026-12-19)
+A panel (pro, EDHREC, theorist, critic) looked at the swap; the user made it on Moxfield. The deck now has 0 Game Changers. The alternate pick was Harrow. Elvish Reclaimer, Expedition Map and Sylvan Scrying were rejected because each one still tutors for a nonbasic land. If the deck needs fewer tutors later, Fauna Shaman -> Merfolk Looter is next. fullpod-dev deck 1e7ce2c83290 is still waiting on an auth token.

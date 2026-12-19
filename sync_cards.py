@@ -38,7 +38,7 @@ ARCHIVE = CARDS + ".gz"
 STATUS = os.path.join(BASE, "cards-status.json")
 LOCAL = os.path.join(BASE, ".cards-local.json")   # gitignored; what THIS machine has
 BULK = "https://api.scryfall.com/bulk-data"
-UA = "mtg-deck-helper/1.0 (narfman0@gmail.com; personal deck research)"
+UA = os.environ.get("MTG_USER_AGENT", "mtg-deck-helper/1.0 (personal deck research)")  # set to add a contact
 KIND = "oracle_cards"
 
 

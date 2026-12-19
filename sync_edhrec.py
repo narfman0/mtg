@@ -32,7 +32,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(BASE, "edhrec")
 INDEX = os.path.join(CACHE, "index.json")
 HOST = "https://json.edhrec.com/pages"
-UA = "mtg-deck-helper/1.0 (narfman0@gmail.com; personal deck research)"
+UA = os.environ.get("MTG_USER_AGENT", "mtg-deck-helper/1.0 (personal deck research)")  # set to add a contact
 DELAY = 0.25  # seconds between requests; EDHREC is a free service, be polite
 
 
