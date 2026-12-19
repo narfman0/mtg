@@ -68,3 +68,6 @@ Two committees (power audit, EDHREC data, online Bracket 2 lists, pod/mana; then
 - Result: $159 Mana Pool / $226 Scryfall, 35 lands (17 sources each colour), 0 Game Changers, 2 tutors by fullpod's rule (Buried Alive, Gravebreaker Lamia), Spellbook E with 0 combos.
 - Open options: Putrefy -> Grist, the Hunger Tide; Dauthi Voidwalker (0/55 Bracket 2 lists) out; Fetid Pools -> Shipwreck Marsh; Swiftfoot Boots.
 - Rejected for the pod: Twilight Diviner, Braids Arisen Nightmare, Seal of Doom, Nevinyrral's Disk; tutors by fullpod's rule: Foreboding Landscape, Binding the Old Gods, Lotuslight Dancers.
+
+## Applied to fullpod-dev (2026-12-19)
+After the 10-swap purchase pass, fullpod-dev deck 1e7ce2c83290 was replaced in place from `decks/muldrotha.txt` (Moxfield link kept). It matched Moxfield card for card: validation ok, 100 cards, 0 unresolved/unsupported, Bracket 2 (Core), 0 Game Changers, tutors Buried Alive and Gravebreaker Lamia. Live-list Spellbook: tag E, 0 combos.
