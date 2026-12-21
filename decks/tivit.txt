@@ -18,6 +18,7 @@
 1 Contaminated Landscape
 1 Council's Judgment
 1 Counterspell
+1 Cyberdrive Awakener
 1 Dark Ritual
 1 Darkwater Catacombs
 1 Deadeye Navigator
@@ -98,5 +99,4 @@
 1 Tivit, Seller of Secrets
 
 # Considering
-1 Cyberdrive Awakener
 1 Smothering Tithe
