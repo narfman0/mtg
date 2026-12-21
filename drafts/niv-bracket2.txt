@@ -1,0 +1,85 @@
+1 Abrade
+1 Aetherize
+1 An Offer You Can't Refuse
+1 Arcane Denial
+1 Arcane Signet
+1 Archmage Emeritus
+1 Archmage of Runes
+1 Blasphemous Act
+1 Brainstorm
+1 Cascade Bluffs
+1 Castle Vantress
+1 Chain of Vapor
+1 Chaos Warp
+1 Command Tower
+1 Commander's Sphere
+1 Consider
+1 Counterspell
+1 Crackling Drake
+1 Deflecting Swat
+1 Electrostatic Field
+1 Expressive Iteration
+1 Fabled Passage
+1 Fact or Fiction
+1 Faerie Mastermind
+1 Faithless Looting
+1 Fellwar Stone
+1 Fiery Inscription
+1 Fiery Islet
+1 Firebrand Archer
+1 Flame of Anor
+1 Frantic Search
+1 Gitaxian Probe
+1 Goblin Electromancer
+1 Guttersnipe
+1 Ionize
+11 Island
+1 Izzet Charm
+1 Izzet Signet
+1 Lightning Bolt
+1 Mental Misstep
+1 Midnight Clock
+7 Mountain
+1 Muddle the Mixture
+1 Murmuring Mystic
+1 Mystic Remora
+1 Mystic Sanctuary
+1 Negate
+1 Opt
+1 Otawara, Soaring City
+1 Ponder
+1 Pongify
+1 Preordain
+1 Pyroblast
+1 Quick Study
+1 Rapid Hybridization
+1 Reflecting Pool
+1 Reforge the Soul
+1 Rewind
+1 Riverglide Pathway // Lavaglide Pathway
+1 Scalding Tarn
+1 Serum Visions
+1 Shivan Reef
+1 Snap
+1 Sol Ring
+1 Spirebluff Canal
+1 Steam Vents
+1 Storm-Kiln Artist
+1 Stormcarved Coast
+1 Sulfur Falls
+1 Swan Song
+1 Talisman of Creativity
+1 Talrand, Sky Summoner
+1 The Locust God
+1 Thermo-Alchemist
+1 Think Twice
+1 Thought Vessel
+1 Thrill of Possibility
+1 Training Center
+1 Treasure Cruise
+1 Veyran, Voice of Duality
+1 Wheel of Misfortune
+1 Windfall
+1 Young Pyromancer
+
+1 Niv-Mizzet, Parun

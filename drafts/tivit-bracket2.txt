@@ -1,0 +1,98 @@
+1 Academy Manufactor
+1 Adarkar Wastes
+1 An Offer You Can't Refuse
+1 Anguished Unmaking
+1 Arcane Denial
+1 Arcane Signet
+1 Azorius Signet
+1 Baleful Strix
+1 Ballot Broker
+1 Brago's Representative
+1 Brago, King Eternal
+1 Brainstorm
+1 Buried Ruin
+1 Caves of Koilos
+1 Choked Estuary
+1 Cloudshift
+1 Coercive Portal
+1 Command Tower
+1 Conjurer's Closet
+1 Contaminated Landscape
+1 Council's Judgment
+1 Counterspell
+1 Custodi Squire
+1 Cyberdrive Awakener
+1 Darkwater Catacombs
+1 Deserted Beach
+1 Dimir Signet
+1 Disciple of the Vault
+1 Dispel
+1 Drowned Catacomb
+1 Ephemerate
+1 Evolving Wilds
+1 Exotic Orchard
+1 Fact or Fiction
+1 Fellwar Stone
+1 Fetid Heath
+1 Flickerwisp
+1 Ghostly Flicker
+1 Glacial Fortress
+1 Godless Shrine
+1 Grudge Keeper
+1 Hallowed Fountain
+1 Illusion of Choice
+3 Island
+1 Isolated Chapel
+1 Lieutenants of the Guard
+1 Lotho, Corrupt Shirriff
+1 Marionette Master
+1 Mind Stone
+1 Mirkwood Bats
+1 Monologue Tax
+1 Morphic Pool
+1 Mulldrifter
+1 Nadier's Nightblade
+1 Negate
+1 Orzhov Signet
+1 Panharmonicon
+1 Path to Exile
+2 Plains
+1 Ponder
+1 Port Town
+1 Prairie Stream
+1 Preordain
+1 Recommission
+1 Reflector Mage
+1 Restoration Angel
+1 Sea of Clouds
+1 Sevinne's Reclamation
+1 Shineshadow Snarl
+1 Skyclave Apparition
+1 Skycloud Expanse
+1 Sol Ring
+1 Solemn Simulacrum
+1 Soulherder
+1 Sphinx's Revelation
+1 Spire of Industry
+1 Split Decision
+1 Sunken Hollow
+1 Supreme Verdict
+1 Swamp
+1 Swiftfoot Boots
+1 Swords to Plowshares
+1 Talisman of Dominance
+1 Talisman of Hierarchy
+1 Talisman of Progress
+1 Teleportation Circle
+1 Toxic Deluge
+1 Trial of a Time Lord
+1 Tyrant's Choice
+1 Underground River
+1 Vault of Champions
+1 Venser, Shaper Savant
+1 Void Rend
+1 Wall of Omens
+1 Watery Grave
+1 Whirler Rogue
+
+1 Tivit, Seller of Secrets
