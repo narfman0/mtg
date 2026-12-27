@@ -29,7 +29,7 @@ List: `drafts/dack-bracket2.txt` (100 cards, 37 lands). Drafted and powered up 2
 
 ## Left out
 - Two-card infinites: Felidar Guardian and Icewind Stalwart (each loops with Restoration Angel and Wispweaver Angel). Never add either while those are in.
-- Annihilator and Blightsteel: kept for the Bracket 3 list, rough on newer players.
+- Annihilator: kept for the Bracket 3 list, rough on newer players. Blightsteel Colossus: the owner finds it boring, out of both lists.
 
 ## Fullpod
 - fullpod-dev deck `9012e4af006d`, replaced in place with this list 2026-12-26.
