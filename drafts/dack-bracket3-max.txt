@@ -11,7 +11,6 @@
 1 Conjurer's Closet
 1 Crystal Vein
 1 Curious Colossus
-1 Cut a Deal
 1 Daydream
 1 Eldrazi Displacer
 1 Emeria, the Sky Ruin
@@ -26,6 +25,7 @@
 1 Galactus, Devourer of Worlds
 1 Generous Gift
 1 Getaway Glamer
+1 Ghostly Prison
 1 Homeward Path
 1 Icewind Stalwart
 1 Karmic Guide
