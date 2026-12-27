@@ -24,3 +24,7 @@ List: `drafts/dack-bracket2.txt` (100 cards, 37 lands). Drafted 2026-12-26; not 
 - Silence/Orim's Chant/Rule of Law lock pieces: above the bracket.
 - Annihilator (Ulamog's Crusher $0.15, Pathrazer of Ulamog $0.71): legal and strong, but rough on newer players. Swap for Serra Avatar and Resolute Archangel if wanted.
 - Cost: Blightsteel Colossus ($40.79), Pearl Medallion ($8.07), Emeria ($8.00).
+
+## Fullpod
+- fullpod-dev deck `9012e4af006d` (added 2026-12-26). Validation ok, no unsupported cards, Bracket 2 estimate (four "tutors", all land searches).
+- The Multiverse Reforged precon (Jace) already runs this Dack; game `938b86fda369` (2026-12-25, won) shows the gift-and-reclaim line working through Trostani Discordant.
